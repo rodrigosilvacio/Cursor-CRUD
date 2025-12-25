@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* ---------- PALETA: Primárias (Azul Pantone) ---------- */
+    --primary: 203 100% 28%;        /* #00578F */
+    --primary-light: 203 100% 38%;  /* #0075BF */
+    --primary-dark: 207 100% 17%;   /* #002B57 */
+    --primary-foreground: 0 0% 100%;
+
+    /* ---------- PALETA: Status ---------- */
+    --success: 147 100% 27%;        /* #008A3E */
+    --success-light: 147 100% 37%;  /* #00BD55 */
+    --warning: 21 96% 45%;          /* #E26300 */
+    --warning-light: 21 96% 55%;    /* #FF8533 */
+    --danger: 0 84% 60%;            /* #EF4444 */
+    --danger-light: 0 84% 70%;      /* #F87171 */
+    --info: 176 40% 54%;            /* #5CC4B8 */
+    --info-light: 176 40% 64%;      /* #7DD1C7 */
+
+    /* ---------- PALETA: Neutras ---------- */
+    --background: 240 10% 96%;      /* #F4F4F6 */
+    --foreground: 222 22% 15%;      /* #1F2937 */
+    --card: 0 0% 100%;              /* #FFFFFF */
+    --card-foreground: 222 22% 15%;
+    --muted: 240 5% 94%;            /* #EFEFEF */
+    --muted-foreground: 240 4% 46%; /* #6B7280 */
+    --border: 240 6% 90%;           /* #E5E5E7 */
+    --input: 240 6% 90%;
+    --ring: 203 100% 28%;
+
+    /* ---------- Sidebar ---------- */
+    --sidebar-bg: 207 100% 17%;     /* #002B57 */
+    --sidebar-fg: 0 0% 100%;        /* #FFFFFF */
+    --sidebar-primary: 176 40% 54%; /* #5CC4B8 */
+    --sidebar-accent: 207 100% 22%; /* #003770 */
+
+    /* ---------- Secondary e Accent ---------- */
+    --secondary: 240 5% 94%;
+    --secondary-foreground: 222 22% 15%;
+    --accent: 240 5% 94%;
+    --accent-foreground: 222 22% 15%;
+
+    /* ---------- Destructive ---------- */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* ---------- Popover ---------- */
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 22% 15%;
+
+    /* ---------- Radius ---------- */
+    --radius: 0.75rem; /* 12px */
+    --radius-lg: 0.75rem;
+    --radius-md: 0.5rem;  /* 8px */
+    --radius-sm: 0.25rem; /* 4px */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+  }
+}
+
+/* Animations */
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slide-in {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes accordion-down {
+  from { height: 0; }
+  to { height: var(--radix-accordion-content-height); }
+}
